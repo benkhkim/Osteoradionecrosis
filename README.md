@@ -14,11 +14,11 @@ and place it in this folder. No other data are required.
 |---|---|---|
 | Core models (RS-CV, RS-gEUD), data loading, metrics | `orn_structured_models.py` | imported by all scripts |
 | Main analysis: 10 repeated hold-out splits, Models A-D, Table 3, Supplementary Table S8 | `run_E7_robustness_splits.py` | `SPLIT=0 python run_E7_robustness_splits.py` ... `SPLIT=9`, then `COMBINE=1 python run_E7_robustness_splits.py` |
-| Revision analyses: minimum sample size (Section 2.4, Supplementary Table S10), corrected resampled t-tests (Section 2.5, Table 3, Supplementary Table S11) | `run_R1_revision_analyses.py` | `python run_R1_revision_analyses.py` (after the main analysis) |
-| Revision sensitivity analysis: non-overlapping test folds (Section 2.5, Supplementary Table S12) | `run_R1_disjoint_folds.py` | `FOLD=0 python run_R1_disjoint_folds.py` ... `FOLD=4`, then `COMBINE=1 python run_R1_disjoint_folds.py` |
-| Second revision: dose perturbation of 78 random patients (Section 3.6, Supplementary Table S13) | `run_R2_dose_perturbation.py` | `SCEN=up10 REP=0 python run_R2_dose_perturbation.py` for SCEN in up10, down10, up20, down20, rand20 and REP 0-4 (after `run_R1_disjoint_folds.py`), then `COMBINE=1 python run_R2_dose_perturbation.py` |
-| Second revision: random and worst-case exclusion of 78 test patients (Supplementary Table S14) | `run_R2_tipping_point.py` | `python run_R2_tipping_point.py` (after `run_R1_disjoint_folds.py`) |
-| Second revision: small-sample risk and dose-metric spread (Supplementary Table S15) | `run_R2_stability_summary.py` | `python run_R2_stability_summary.py` (after the main analysis) |
+| Minimum sample size (Section 2.4, Supplementary Table S10), corrected resampled t-tests (Section 2.5, Table 3, Supplementary Table S11) | `run_R1_revision_analyses.py` | `python run_R1_revision_analyses.py` (after the main analysis) |
+| Sensitivity analysis: non-overlapping test folds (Section 2.5, Supplementary Table S12) | `run_R1_disjoint_folds.py` | `FOLD=0 python run_R1_disjoint_folds.py` ... `FOLD=4`, then `COMBINE=1 python run_R1_disjoint_folds.py` |
+| Second analysis: dose perturbation of 78 random patients (Section 3.6, Supplementary Table S13) | `run_R2_dose_perturbation.py` | `SCEN=up10 REP=0 python run_R2_dose_perturbation.py` for SCEN in up10, down10, up20, down20, rand20 and REP 0-4 (after `run_R1_disjoint_folds.py`), then `COMBINE=1 python run_R2_dose_perturbation.py` |
+| Second analysis: random and worst-case exclusion of 78 test patients (Supplementary Table S14) | `run_R2_tipping_point.py` | `python run_R2_tipping_point.py` (after `run_R1_disjoint_folds.py`) |
+| Second analysis: small-sample risk and dose-metric spread (Supplementary Table S15) | `run_R2_stability_summary.py` | `python run_R2_stability_summary.py` (after the main analysis) |
 | Fig. 3 | `make_fig3.py` | `python make_fig3.py` |
 | Final model, Table 4, Fig. 2 | `make_dataset_figures.py` | `NBOOT=200 python make_dataset_figures.py` |
 | Decision-curve analysis, post hoc (Supplementary Table S7, Fig. S4) | `run_S5_dca_repeated.py` | `python run_S5_dca_repeated.py`, then `COMBINE=1 python run_S5_dca_repeated.py` |
