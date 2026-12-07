@@ -1,5 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35954334/README.md)
-
 Radiobiologically structured time-to-event NTCP for mandibular osteoradionecrosis
 Kim KH, Lee S; Radiological Physics and Technology 
 
