@@ -19,13 +19,10 @@ and place it in this folder. No other data are required.
 | Second analysis: dose perturbation of 78 random patients (Section 3.6, Supplementary Table S13) | `run_R2_dose_perturbation.py` | `SCEN=up10 REP=0 python run_R2_dose_perturbation.py` for SCEN in up10, down10, up20, down20, rand20 and REP 0-4 (after `run_R1_disjoint_folds.py`), then `COMBINE=1 python run_R2_dose_perturbation.py` |
 | Second analysis: random and worst-case exclusion of 78 test patients (Supplementary Table S14) | `run_R2_tipping_point.py` | `python run_R2_tipping_point.py` (after `run_R1_disjoint_folds.py`) |
 | Second analysis: small-sample risk and dose-metric spread (Supplementary Table S15) | `run_R2_stability_summary.py` | `python run_R2_stability_summary.py` (after the main analysis) |
-| Fig. 3 | `make_fig3.py` | `python make_fig3.py` |
-| Final model, Table 4, Fig. 2 | `make_dataset_figures.py` | `NBOOT=200 python make_dataset_figures.py` |
 | Decision-curve analysis, post hoc (Supplementary Table S7, Fig. S4) | `run_S5_dca_repeated.py` | `python run_S5_dca_repeated.py`, then `COMBINE=1 python run_S5_dca_repeated.py` |
 | Supplementary Figs. S1 and S4 (redrawn from stored results) | `make_suppfigs.py` | `python make_suppfigs.py` |
 | Bootstrap of the learned critical volume v (Results 3.5: 25–35%) | `bootstrap_v_selection.py` | `python bootstrap_v_selection.py` |
 | DVH consistency check and additional cohort table (Supplementary Section 6, Tables S8-S9) | `dvh_consistency_and_cohort.py` | `python dvh_consistency_and_cohort.py` |
-| Study flow chart (Fig. 1) | `make_flowchart.py` | `python make_flowchart.py` |
 | Exploratory analyses (Supplementary Sections 1-4) | `orn_structured_models.py --csv TTE_ORN_data_Figshare.csv`, `run_experiments.py` (prior sensitivity), `run_E4_fair_selection.py`, `run_E5_geudcox_calibration_dca.py` (structure ablation; `PEN_MODE=tuned`), `run_E6_partial_volume_dose.py`, `explore_variants.py` | see each file |
 | Pipeline test without real data | `make_mock_orn_data.py` | `python make_mock_orn_data.py --out mock_orn.csv` |
 
